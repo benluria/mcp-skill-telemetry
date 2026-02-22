@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "skill-telemetry", "skill-telemetry", "{C6235DC3-0777-B196-3B99-076A263D5E17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkillTelemetry", "SkillTelemetry.csproj", "{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1168C6E9-BF93-AC3B-1069-9C6E658DC1F2} = {C6235DC3-0777-B196-3B99-076A263D5E17}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9098DCC3-E8D9-40AA-9B35-992217861764}
+	EndGlobalSection
+EndGlobal
