@@ -9,7 +9,6 @@ mcp-skill-telemetry/
 ├── README.md                           # You are here
 ├── LICENSE                             # MIT License
 ├── CONTRIBUTING.md                     # Contribution guidelines
-├── PUBLISHING.md                       # How to publish to GitHub
 │
 ├── instructions/                       # 📋 Copy this to your workspace
 │   └── skill-telemetry.instructions.md # Global instruction file for agents
